@@ -1,0 +1,354 @@
+body {
+    /* background: linear-gradient(135deg, #4e73df, #1cc88a); */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(78, 115, 223, 0.5);
+    border-color: #4e73df;
+}
+
+.styleError {
+    color: red;
+    font-size: 13px;
+    /* margin-top: 3px; */
+}
+
+.stylegender {
+    margin-top: -28px;
+    margin-left: 54%;
+}
+
+.copybtn {
+    margin-top: 24px;
+    margin-left: 15px;
+    height: 37px;
+    border-radius: 13px !important;
+}
+
+.stylevalbox {
+    border: 2px solid #ced4da;
+    background-color: #4e73df;
+    padding: 1px 6px;
+    border-radius: 5px;
+    width: max-content;
+    display: flex;
+    margin-top: 5px;
+}
+
+.selectedhobby {
+    display: flex;
+}
+
+.storevalue {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.removebtn {
+    border: 2px solid #ced4da;
+    padding: 0px 5px;
+    margin-left: -6px;
+    border-radius: 7px;
+    background-color: #ff6262;
+    height: 31px;
+    margin-top: 5px;
+
+}
+
+.stylegender {
+    display: contents;
+}
+
+.stylevalbox {
+    margin-right: 5px;
+}
+
+.stylelabelf {
+    margin-left: 10px;
+}
+
+.tablebtn {
+    display: flex;
+    justify-content: end;
+    margin: 10px 15px;
+}
+
+.modal-dialog {
+    max-width: 1000px !important;
+}
+
+.adddatabtn {
+    background-color: #9f7aea !important;
+    color: white !important;
+}
+
+.adddatabtn:focus {
+    box-shadow: 0 0 0 .25rem rgba(111, 66, 193, .5) !important;
+}
+
+.sbtn:focus {
+    box-shadow: 0 0 0 .25rem rgba(111, 66, 193, .5) !important;
+}
+
+.deleteicon {
+    margin-right: 5px;
+    color: red;
+}
+
+.updateicon {
+    color: rgb(4, 4, 4);
+}
+
+.disableicon {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.main-searchdiv {
+    margin: 10px 0px !important;
+    background: #ffffff;
+    box-shadow: 0 6px 18px rgba(111, 66, 193, 0.1);
+}
+
+.sinput {
+    border-color: #6f42c1 !important;
+    border-radius: 10px !important;
+}
+
+.sinput:focus {
+    box-shadow: 0 0 0 .25rem rgba(111, 66, 193, .5) !important;
+}
+
+.sbtn {
+    background-color: #9f7aea !important;
+    border-color: #9f7aea !important;
+    border-radius: 10px !important;
+    padding: 5px 10px;
+}
+
+.sbtn:focus {
+    box-shadow: 0 0 0 .25rem rgba(111, 66, 193, .5) !important;
+}
+
+.buttontable {
+    width: 100%;
+    margin: 40px auto;
+}
+
+.table {
+    border-radius: 12px !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+thead {
+    background-color: #9f7aea;
+    color: white;
+}
+
+.tabledatabody {
+    background-color: lightgrey;
+}
+
+thead th {
+    padding: 14px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+tbody td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 14px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #eef3ff;
+    cursor: pointer;
+}
+
+.main-table {
+    border-radius: 15px;
+}
+
+.main-searchdiv {
+    border-radius: 15px;
+    box-shadow: 0px 2px 7px 0px #a7a7a7;
+    padding: 9px 0px;
+    max-width: 100% !important;
+}
+
+.user-icon {
+    color: white;
+    font-size: 14px;
+}
+
+.searchicon {
+    margin-right: 5px;
+    font-size: 15px;
+}
+
+.heading {
+    text-align: center;
+}
+
+.closebtn {
+    border-radius: 13px !important;
+}
+
+.savebtn {
+    border-radius: 13px !important;
+}
+
+.btnforpagestyling {
+    padding: 0px !important;
+}
+
+.pagesbtns {
+    padding: 0px 5px !important;
+    margin-right: 5px !important;
+    border-radius: 7px !important;
+}
+
+.stylepagination {
+    display: flex;
+}
+
+.changesbtn {
+    padding: 0px !important;
+    margin-right: 5px;
+    border-radius: 7px !important;
+    background-color: rgb(159, 122, 234);
+    border-color: #9f7aea;
+}
+
+.pagesbtns {
+    background-color: #9f7aea;
+    border-color: #9f7aea;
+}
+
+.dataraduis {
+    border-radius: 20px !important;
+}
+
+@media (max-width:575px) {
+    .searchregi {
+        gap: 10px !important;
+        margin-top: 10px;
+    }
+
+    .sbtn {
+        font-size: 14px;
+
+        i {
+            font-size: 12px;
+        }
+    }
+}
+
+.stylepagination {
+    margin-top: -20px !important;
+}
+
+.selectdatanumber {
+    margin-left: 10px;
+    border-radius: 4px;
+    background-color: rgb(159, 122, 234);
+    border-color: #9f7aea;
+    padding: 2px 5px;
+}
+
+.active {
+    background-color: #b8a7d9;
+    border: #b8a7d9;
+    font-size: 18px;
+}
+
+.searchregi {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+}
+
+.text-th {
+    cursor: pointer;
+}
+
+.activebtn {
+    background-color: #9f7aea;
+    border: none !important;
+    color: white;
+    border-radius: 10px;
+}
+
+.activebtn:focus {
+    box-shadow: 0 0 0 .15rem rgba(171, 142, 226, 0.5);
+}
+
+.modalcontentarea {
+    border-radius: 20px !important;
+}
+
+.StatusButton {
+    background-color: rgb(159, 122, 234);
+    border: none !important;
+    padding: 3px 10px;
+    border-radius: 12px;
+    color: white;
+}
+
+.hobbybtn {
+    display: flex;
+}
+
+.hobbygender {
+    display: flex;
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.confirmpass-box {
+    position: relative;
+}
+
+.confirmpass-box i {
+    position: absolute;
+    right: 10px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    cursor: pointer;
+}
+
+/* scrollbar width */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+/* scrollbar handle */
+::-webkit-scrollbar-thumb {
+    background: #9f7aea;
+    border-radius: 5px;
+}

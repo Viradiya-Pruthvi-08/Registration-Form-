@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FROM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+        integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+        integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./fromstyle.css">
+</head>
+
+<body>
+    <div class="form">
+        <div class="main-content-form">
+
+            <div class="modal fade main-content-form contents-modal" id="exampleModal" tabindex="-1"
+                data-bs-keyboard="false" data-bs-backdrop="static" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog" id="popUpForm">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">Registration Form</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="container">
+                                <div class="main-content">
+                                    <div class="row">
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="input"><span>FirstName:</span></label>
+                                            <input class="form-control" onkeyup="check(this, 'firstNameerror')"
+                                                id="fname" type="text" name="firstname"
+                                                placeholder="Enter Your FirstName">
+                                            <div id="firstNameerror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="input"><span>MiddleName:</span></label>
+                                            <input class="form-control" onkeyup="check(this, 'middleNameerror')"
+                                                id="mname" type="text" name="middlename"
+                                                placeholder="Enter Your MiddleName">
+                                            <div id="middleNameerror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="input"><span>LastName:</span></label>
+                                            <input class="form-control" onkeyup="check(this, 'lastNameerror')"
+                                                id="lname" type="text" name="lastname"
+                                                placeholder="Enter Your LastName">
+                                            <div id="lastNameerror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="input"><span>PhoneNo:</span></label>
+                                            <input class="form-control" onkeyup="check(this, 'phonenoerror')"
+                                                id="phoneno" type="tel" name="phone-no"
+                                                placeholder="Enter Your Phone-No" minlength="0" maxlength="10"
+                                                inputmode="numeric" pattern="[0-9]*"
+                                                oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                                            <div id="phonenoerror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="input"><span>EMail:</span></label>
+                                            <input class="form-control" onkeyup="check(this, 'emailerror')" id="email"
+                                                type="email" name="email" placeholder="Enter Your E-mail">
+                                            <div id="emailerror" class="styleError"></div>
+                                            <div id="specialsymbolerror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6 dropdwon">
+                                            <label for="input"><span>Birth-Of-Date:</span></label>
+                                            <input class="form-control" onkeyup="check(this, 'boderror')"
+                                                onchange="check(this, 'boderror')" id="dob" type="date" name="bod"
+                                                placeholder="Enter Your BOD">
+                                            <div id="boderror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="country"><span>Country :</span></label>
+                                            <select class="form-control" name="country" id="country"
+                                                onchange="selectvalidation()" onkeyup="check(this, 'countryerror')">
+                                                <option value="" disabled selected>Select Country</option>
+                                            </select>
+                                            <div id="countryerror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="state"><span>State :</span></label>
+                                            <select class="form-control" name="state" id="state"
+                                                onchange="selectcity(); check(this, 'stateerror')">
+                                                <option value="" disabled selected>Select State</option>
+                                            </select>
+                                            <div id="stateerror" class="styleError"></div>
+                                        </div>
+                                        <div class="col-lg-4 col-sm-6">
+                                            <label for="city"><span>City :</span></label>
+                                            <select class="form-control" name="city" id="city"
+                                                onclick="check(this, 'cityerror')">
+                                                <option value="" disabled selected>Select City</option>
+                                            </select>
+                                            <span id="cityerror" class="styleError"></span>
+                                        </div>
+                                        <div class="col-lg-8 col-sm-6">
+                                            <div class="w-100 d-flex align-items-center ">
+                                                <div class="check w-100">
+                                                    <label for="input"><span>Hobby :</span></label>
+                                                    <input type="text" class="checkhobby form-control" id="hooby"
+                                                        placeholder="Enter Your Hobbys"
+                                                        oninput="check(this, 'hobbyerror')"
+                                                        onkeydown="enterhobby(event)">
+                                                    <div id="hobbyerror" class="styleError"></div>
+                                                </div>
+                                                <div class="checkbtn">
+                                                    <button onclick="copyhobby()" type="button"
+                                                        class="copybtn btn btn-primary"><span>Add</span>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <span id="btnstore" class="storevalue"></span>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-4 col-sm-6 radio-btn">
+
+                                            <label class="form-label"><span>Gender :</span></label>
+
+                                            <div class="gendermf" id="gender">
+
+                                                <label class="form-check-label">
+                                                    <input type="radio" class="gender" name="gender" value="male"
+                                                        onclick="checkGender()">
+                                                    Male
+                                                </label>
+
+                                                <label class="form-check-label">
+                                                    <input type="radio" class="gender" name="gender" value="female"
+                                                        onclick="checkGender()">
+                                                    Female
+                                                </label>
+
+                                            </div>
+
+                                            <div id="gendererror" class="styleError stylegender"></div>
+
+                                        </div>
+                                        <div class="passowrd col-lg-6 col-sm-6">
+                                            <label for="passowrd" class="form-check-label"><span>Password
+                                                    :</span></label>
+                                            <div class="password-box">
+                                                <input type="password" id="password" class="pass form-control"
+                                                    placeholder="Enter Password" onkeyup="check(this, 'passowrderror')">
+
+                                                <i class="fa-solid fa-eye-slash" onclick="showvalue()"></i>
+                                            </div>
+                                            <div id="passowrderror" class="styleError"></div>
+                                            <div id="conpass" class="styleError"></div>
+                                        </div>
+                                        <div class="confirmpass col-lg-6 col-sm-6">
+                                            <label for="confirm-passowrd" class="form-check-label"><span>ConfirmPassword
+                                                    :</span></label>
+                                            <div class="confirmpass-box">
+                                                <input type="password" id="confirmpassword"
+                                                    class="confirmpass form-control"
+                                                    placeholder="Enter Confirm-Password"
+                                                    onkeyup="check(this,'confirmpassowrderror')">
+                                                <i class="fa-solid fa-eye-slash" onclick="showvalueicon()"></i>
+                                            </div>
+                                            <div id="confirmpassowrderror" class="styleError"></div>
+                                            <div id="botherror" class="styleError"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="closebtn btn btn-secondary" data-bs-dismiss="modal"
+                                    onclick="clearvalue()"><span>Close</span></button> <!--CLOSE BUTTON-->
+                                <button type="button" id="submitbtn" class=" savebtn btn btn-primary"
+                                    onclick="gettext()">
+                                    <span>Save</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid">
+            <div class="buttontable">
+                <div class="tabletop">
+                    <div id="search" class="row main-searchdiv">
+                        <div class="col-12 col-sm-6">
+                            <input type="search" id="searchfname" onkeyup="searchByFirstName()"
+                                class="form-control sinput"
+                                placeholder="Search Here">
+                        </div>
+                        <div class="searchregi col-12 col-sm-6">
+                            <div class="sercbutton">
+                                <button type="button" class="btn btn-primary sbtn" id="searchbtn"
+                                    onclick="searchByFirstName()"><i class="fa fa-search searchicon"
+                                        aria-hidden="true"></i>
+                                    <span class="innertext1">Search</span></button>
+                            </div>
+                            <div class="sercbutton">
+                                <button type="button" class="btn btn-primary sbtn " data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal"><i class="fa fa-user-plus user-icon"
+                                        aria-hidden="true"></i>
+                                    <span class="innertext2">Add User</span></button> <!-- d-none d-lg-inline -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="table-responsive main-table">
+                    <div class="dataraduis">
+                        <div class="table">
+                            <table class="table table-hover" id="datatable">
+                                <div class="tabledata">
+                                    <thead class="heading">
+                                        <tr>
+                                            <th>No</th>
+                                            <th onclick="sortdata('FirstName')"><span class="text-th">FirstName</span>
+                                            </th>
+                                            <th onclick="sortdata('MiddleName')"><span class="text-th">MiddleName</span>
+                                            </th>
+                                            <th onclick="sortdata('LastName')"><span class="text-th">LastName</span>
+                                            </th>
+                                            <th onclick="sortdata('PhoneNo')"><span class="text-th">Phone</span></th>
+                                            <th onclick="sortdata('EMail')"><span class="text-th">Email</span></th>
+                                            <th onclick="sortdata('BirthOfDate')"><span class="text-th">DOB</span></th>
+                                            <th onclick="sortdata('Country')"><span class="text-th">Country</span></th>
+                                            <th onclick="sortdata('State')"><span class="text-th">State</span></th>
+                                            <th onclick="sortdata('City')"><span class="text-th">City</span></th>
+                                            <th><span class="text">Hobby</span></th>
+                                            <th><span class="text">Gender</span></th>
+                                            <th><span class="text">Password</span></th>
+                                            <th onclick="sortdata('isstatus')" id="Statusbutton"><span
+                                                    class="text-th">Status</span></th>
+                                            <th><span class="text">Action</span></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="tablebody" class="tabledatabody"></tbody>
+                                </div>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class=" main-pagination">
+                <div id="pagination" class="stylepagination">
+                    <div class="icons-btn">
+                        <button class="changesbtn"><i class="fa-solid fa-angles-left icon-left" id="prev"
+                                onclick="clickprev()"></i></button>
+                    </div>
+                    <span id="page"></span>
+                    <div class="icons-btn">
+                        <button class="changesbtn"><i class="fa-solid fa-angles-right icon-right" id="next"
+                                onclick="clicknext()"></i></button>
+                    </div>
+                    <div class="selectdata">
+                        <select name="data" onchange="changesalldata()" class="selectdatanumber" id="perpagedata">
+                            <option id="valueone" value="5"><span>5</span></option>
+                            <option id="valuetwo" value="10"><span>10</span></option>
+                            <option id="valuethree" value="15"><span>15</span></option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal-status">
+        <div class="modal" id="modalavcdeav" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content modalcontentarea">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Conformation</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body" id="mainbodayshowtext">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" id="notdeavtive" class="StatusButton"
+                            data-bs-dismiss="modal">Cancel</button>
+                        <button type="button" id="condeactive" class="StatusButton">Yes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+
+</html>
